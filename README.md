@@ -21,10 +21,15 @@ LetsDefend – For SOC operations and blue team skills.
 HackTheBox – For advanced ethical hacking simulations.
 ## Future Certifications
 I am committed to continuous professional development and plan to earn the following certifications:
+
 CompTIA Security+ – Foundational cybersecurity skills.
+
 Certified Ethical Hacker (CEH) – Advanced offensive security and penetration testing.
+
 CompTIA CySA+ – Cybersecurity analyst skills focused on threat detection and response.
+
 Certified SOC Analyst (CSA) – Blue team operations and monitoring.
+
 ## Career Goals
 To enter and start my career as a Security Operations Center (SOC) Analyst or Cybersecurity Intern, where I can apply my skills and keep learning from real-world experiences. My goal is to develop strong expertise in incident response and threat hunting, helping organizations strengthen their defenses and build resilience against evolving cyber threats. I’m committed to continuous growth through certifications, hands-on training, and active engagement with the cybersecurity community.
 ## Reflection
