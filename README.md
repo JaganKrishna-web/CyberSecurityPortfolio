@@ -17,7 +17,9 @@ Security Configuration
 Implementing and documenting steps to secure systems against common vulnerabilities.
 ## Hands-On Platforms
 TryHackMe – For penetration testing and red team fundamentals.
+
 LetsDefend – For SOC operations and blue team skills.
+
 HackTheBox – For advanced ethical hacking simulations.
 ## Future Certifications
 I am committed to continuous professional development and plan to earn the following certifications:
